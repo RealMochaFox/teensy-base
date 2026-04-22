@@ -1,0 +1,17 @@
+# Build output
+build/
+*.hex
+*.elf
+*.eep
+*.lst
+*.map
+
+# Project-local Arduino data (Teensy core, indexes, caches)
+.arduino/
+
+# macOS
+.DS_Store
+
+# Editor / tool state
+.vscode/ipch/
+*.swp

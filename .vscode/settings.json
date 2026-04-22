@@ -1,0 +1,20 @@
+{
+  "files.associations": {
+    "*.ino": "cpp",
+    "*.h": "c",
+    "*.hpp": "cpp"
+  },
+  "C_Cpp.default.cStandard": "c11",
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.intelliSenseMode": "clang-x64",
+  "makefile.configureOnOpen": true,
+  "editor.formatOnSave": true,
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.exclude": {
+    "build/": true,
+    ".arduino/": true
+  }
+}

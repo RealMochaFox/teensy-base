@@ -1,0 +1,58 @@
+{
+  "configurations": [
+    {
+      "name": "Teensy++ 2.0 (AT90USB1286, 8-bit AVR)",
+      "includePath": [
+        "${workspaceFolder}/src/**",
+        "${workspaceFolder}/lib/**",
+        "${workspaceFolder}/.arduino/packages/teensy/hardware/avr/*/cores/teensy/**",
+        "${workspaceFolder}/.arduino/packages/teensy/hardware/avr/*/libraries/**",
+        "${workspaceFolder}/.arduino/packages/teensy/tools/teensy-compile/*/avr/avr/include/**"
+      ],
+      "defines": [
+        "__AVR__",
+        "__AVR_AT90USB1286__",
+        "F_CPU=16000000L",
+        "ARDUINO=10819",
+        "ARDUINO_ARCH_AVR",
+        "USB_SERIAL",
+        "LAYOUT_US_ENGLISH"
+      ],
+      "compilerPath": "/usr/bin/clang",
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "clang-x64"
+    }
+
+    // ------------------------------------------------------------------
+    // Example alternate configuration for Teensy 4.1 (ARM Cortex-M7).
+    // Copy this block into the "configurations" array above and rename
+    // the active config (or set it in the VS Code status bar) when you
+    // swap boards. Remember to also update BOARD in mise.toml and LED_PIN
+    // in src/main.ino (pin 13 on Teensy 3.x / 4.x / LC).
+    // ------------------------------------------------------------------
+    // ,{
+    //   "name": "Teensy 4.1 (IMXRT1062, Cortex-M7)",
+    //   "includePath": [
+    //     "${workspaceFolder}/src/**",
+    //     "${workspaceFolder}/lib/**",
+    //     "${workspaceFolder}/.arduino/packages/teensy/hardware/avr/*/cores/teensy4/**",
+    //     "${workspaceFolder}/.arduino/packages/teensy/hardware/avr/*/libraries/**"
+    //   ],
+    //   "defines": [
+    //     "__IMXRT1062__",
+    //     "ARDUINO_TEENSY41",
+    //     "F_CPU=600000000",
+    //     "ARDUINO=10819",
+    //     "ARDUINO_ARCH_AVR",
+    //     "USB_SERIAL",
+    //     "LAYOUT_US_ENGLISH"
+    //   ],
+    //   "compilerPath": "/usr/bin/clang",
+    //   "cStandard": "c11",
+    //   "cppStandard": "c++17",
+    //   "intelliSenseMode": "clang-arm"
+    // }
+  ],
+  "version": 4
+}

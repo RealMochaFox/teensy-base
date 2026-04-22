@@ -1,0 +1,36 @@
+[tools]
+"aqua:arduino/arduino-cli" = "latest"
+
+[env]
+# Active board selection — change this single line to switch boards.
+# See boards.mk for supported values and add more as needed.
+BOARD = "teensypp2"
+
+SKETCH_DIR = "src"
+SKETCH = "src/main.ino"
+BUILD_DIR = "build"
+TEENSY_BOARDS_URL = "https://www.pjrc.com/teensy/package_teensy_index.json"
+
+# Keep Arduino's user + data dirs inside the project so everything is
+# self-contained and reproducible. The `core install` command will put
+# the Teensy core under ./.arduino/packages/teensy/…
+ARDUINO_DIRECTORIES_USER = "{{config_root}}"
+ARDUINO_DIRECTORIES_DATA = "{{config_root}}/.arduino"
+
+# ---------------------------------------------------------------------------
+# Board reference — BOARD values recognized by boards.mk
+#
+#   BOARD          FQBN                       MCU              LED  Arch
+#   -----------    -----------------------    -------------    ---  ----------
+#   teensypp2      teensy:avr:teensypp2       at90usb1286      6    8-bit AVR  (active)
+#   teensy2        teensy:avr:teensy2         atmega32u4       11   8-bit AVR
+#   teensyLC       teensy:avr:teensyLC        mkl26z64         13   Cortex-M0+
+#   teensy31       teensy:avr:teensy31        mk20dx256        13   Cortex-M4
+#   teensy35       teensy:avr:teensy35        mk64fx512        13   Cortex-M4F
+#   teensy36       teensy:avr:teensy36        mk66fx1m0        13   Cortex-M4F
+#   teensy40       teensy:avr:teensy40        imxrt1062        13   Cortex-M7
+#   teensy41       teensy:avr:teensy41        imxrt1062        13   Cortex-M7
+#
+# NOTE: PJRC keeps every Teensy under the single `teensy:avr` package, even
+# the ARM boards. The package name is legacy, not a lie about the arch.
+# ---------------------------------------------------------------------------
