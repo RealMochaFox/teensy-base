@@ -5,8 +5,8 @@
 
 include boards.mk
 
-SKETCH_DIR        ?= src
-SKETCH            ?= src/main.ino
+SKETCH_DIR        ?= src/main
+SKETCH            ?= src/main/main.ino
 BUILD_DIR         ?= build
 TEENSY_BOARDS_URL ?= https://www.pjrc.com/teensy/package_teensy_index.json
 PORT              ?= $(shell ls /dev/tty.usbmodem* 2>/dev/null | head -n1)

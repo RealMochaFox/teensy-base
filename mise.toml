@@ -6,8 +6,8 @@
 # See boards.mk for supported values and add more as needed.
 BOARD = "teensypp2"
 
-SKETCH_DIR = "src"
-SKETCH = "src/main.ino"
+SKETCH_DIR = "src/main"
+SKETCH = "src/main/main.ino"
 BUILD_DIR = "build"
 TEENSY_BOARDS_URL = "https://www.pjrc.com/teensy/package_teensy_index.json"
 
